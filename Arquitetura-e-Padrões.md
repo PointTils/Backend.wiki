@@ -11,29 +11,63 @@ Diante disso, os pacotes do projeto estão divididos da forma abaixo:
 ```
 📁 **pointtils/**: Aplicação principal Spring Boot
 
-📁 **src/**
-├── 📁 **main/**
-│   ├── 📁 **java/com/pointtils/pointtils/**
-│   │   ├── 📁 **src/**: Código fonte principal
-│   │   │   ├── 📁 **application/**: Lógica de aplicação
-│   │   │   │   ├── 📁 **controllers/**: Controladores REST
-│   │   │   │   ├── 📁 **dto/**: Objetos de transferência de dados
-│   │   │   │   ├── 📁 **mapper/**: Mapeadores DTO-Entity
-│   │   │   │   └── 📁 **services/**: Serviços de negócio
-│   │   │   ├── 📁 **core/**: Núcleo do domínio
-│   │   │   │   └── 📁 **domain/**: Entidades e enums
-│   │   │   └── 📁 **infrastructure/**: Infraestrutura
-│   │   │       ├── 📁 **configs/**: Configurações
-│   │   │       └── 📁 **repositories/**: Repositórios
-│   │   └── 📁 **resources/**: Arquivos de configuração
-└── 📁 **test/**: Testes unitários e de integração
-
-📁 **utils/**: Utilitários e serviços auxiliares
-├── 📁 **sonarqube/**: Configuração SonarQube
-└── 📁 **postgres/**: Configuração PostgreSQL
-
+```
+.
+├── pointtils/                        # Aplicação principal
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/com/pointtils/pointtils/
+│   │   │   │   ├── src/                  # Código fonte principal
+│   │   │   │   │   ├── application/      # Lógica de aplicação
+│   │   │   │   │   │   ├── controllers/  # Controladores REST
+│   │   │   │   │   │   ├── dto/          # Objetos de transferência
+│   │   │   │   │   │   ├── mapper/       # Mapeadores DTO-Entity
+│   │   │   │   │   │   └── services/     # Serviços de negócio
+│   │   │   │   │   ├── core/             # Núcleo do domínio
+│   │   │   │   │   │   └── domain/       # Entidades e enums
+│   │   │   │   │   └── infrastructure/   # Infraestrutura
+│   │   │   │   │       ├── configs/      # Configurações
+│   │   │   │   │       └── repositories/ # Repositórios
+│   │   ├── resources/                # Arquivos de configuração
+│   └── test/                         # Testes unitários
+├── utils/                            # Utilitários e serviços auxiliares
+│   ├── sonarqube/                    # Configuração SonarQube
+│   │   └── Dockerfile
+│   └── postgres/                     # Configuração PostgreSQL
+│       └── Dockerfile
+├── docker-compose.yaml               # Orquestração unificada de containers
+└── sonarqube-docker-compose.yaml     # Docker-compose antigo (legado)
+```
 ## Arquitetura em Camadas
 ```
+┌─────────────────────────────────────────────────┐
+│                    API REST                     │
+└─────────────────────────────────────────────────┘
+                      │
+                      ▼
+┌─────────────────────────────────────────────────┐
+│                 Controllers (REST)              │
+│ - PointController                               │
+└─────────────────────────────────────────────────┘
+                      │
+                      ▼
+┌─────────────────────────────────────────────────┐
+│                    Services                     │
+│ - PointService                                  │
+└─────────────────────────────────────────────────┘
+                      │
+                      ▼
+┌─────────────────────────────────────────────────┐
+│                  Repositories                   │
+│ - PointRepository                               │
+└─────────────────────────────────────────────────┘
+                      │
+                      ▼
+┌─────────────────────────────────────────────────┐
+│                     Domain                      │
+│ - Point (Entidade)                              │
+│ - PointType (Enum)                              │
+└──────────────────
 O backend segue uma arquitetura em camadas bem definida:
 ```
 
