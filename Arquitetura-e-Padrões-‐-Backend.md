@@ -22,11 +22,10 @@ Diante disso, os pacotes do projeto estão divididos da forma abaixo:
 │   │   │       └── 📁 **repositories/**: Repositórios
 │   │   └── 📁 **resources/**: Arquivos de configuração
 └── 📁 **test/**: Testes unitários e de integração
-
+|
 📁 **utils/**: Utilitários e serviços auxiliares
 ├── 📁 **sonarqube/**: Configuração SonarQube
 └── 📁 **postgres/**: Configuração PostgreSQL
-
 ## Arquitetura em Camadas
 
 O backend segue uma arquitetura em camadas bem definida:
