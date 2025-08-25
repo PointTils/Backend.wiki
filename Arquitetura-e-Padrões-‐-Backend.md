@@ -4,28 +4,27 @@ O projeto Java Spring Boot do repositório de Backend está organizado seguindo 
 
 Diante disso, os pacotes do projeto estão divididos da forma abaixo:
 
-📁 **pointtils/**: Aplicação principal Spring Boot
-
-📁 **src/**
-├── 📁 **main/**
-│   ├── 📁 **java/com/pointtils/pointtils/**
-│   │   ├── 📁 **src/**: Código fonte principal
-│   │   │   ├── 📁 **application/**: Lógica de aplicação
-│   │   │   │   ├── 📁 **controllers/**: Controladores REST
-│   │   │   │   ├── 📁 **dto/**: Objetos de transferência de dados
-│   │   │   │   ├── 📁 **mapper/**: Mapeadores DTO-Entity
-│   │   │   │   └── 📁 **services/**: Serviços de negócio
-│   │   │   ├── 📁 **core/**: Núcleo do domínio
-│   │   │   │   └── 📁 **domain/**: Entidades e enums
-│   │   │   └── 📁 **infrastructure/**: Infraestrutura
-│   │   │       ├── 📁 **configs/**: Configurações
-│   │   │       └── 📁 **repositories/**: Repositórios
-│   │   └── 📁 **resources/**: Arquivos de configuração
-└── 📁 **test/**: Testes unitários e de integração
-|
-📁 **utils/**: Utilitários e serviços auxiliares
-├── 📁 **sonarqube/**: Configuração SonarQube
-└── 📁 **postgres/**: Configuração PostgreSQL
+```
+pointtils/
+├── src/
+│   ├── main/
+│   │   ├── java/com/pointtils/pointtils/
+│   │   │   ├── src/                  # Código fonte principal
+│   │   │   │   ├── application/      # Lógica de aplicação
+│   │   │   │   │   ├── controllers/  # Controladores REST
+│   │   │   │   │   ├── dto/          # Objetos de transferência
+│   │   │   │   │   ├── mapper/       # Mapeadores DTO-Entity
+│   │   │   │   │   └── services/     # Serviços de negócio
+│   │   │   │   ├── core/             # Núcleo do domínio
+│   │   │   │   │   └── domain/       # Entidades e enums
+│   │   │   │   └── infrastructure/   # Infraestrutura
+│   │   │   │       ├── configs/      # Configurações
+│   │   │   │       └── repositories/ # Repositórios
+│   │   ├── resources/                # Arquivos de configuração
+│   └── test/                         # Testes unitários
+├── Dockerfile                        # Configuração Docker
+└── docker-compose.yaml               # Orquestração containers
+```
 ## Arquitetura em Camadas
 
 O backend segue uma arquitetura em camadas bem definida:
