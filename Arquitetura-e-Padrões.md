@@ -4,6 +4,7 @@
 O projeto Java Spring Boot do repositório de Backend está organizado seguindo uma arquitetura limpa (Clean Architecture) com separação clara de camadas. Essa abordagem envolve a divisão da aplicação em camadas bem definidas, cada uma com responsabilidades específicas, promovendo desacoplamento, testabilidade e manutenibilidade.
 
 Diante disso, os pacotes do projeto estão divididos da forma abaixo:
+```
 📁 **pointtils/**: Aplicação principal Spring Boot
 
 ```
