@@ -153,7 +153,7 @@ public String generateToken() {
 - ✅ Sessões stateless
 
 ### Pontos de Melhoria:
-- ⚠️ Chave JWT hardcoded no `.env` (deveria usar secrets management)
+- ⚠️ Chave JWT hardcoded no `.env` (Será utilizado secrets management)
 - ⚠️ Falta refresh tokens
 - ⚠️ Validação limitada (apenas expiração)
 - ⚠️ Sem revogação de tokens
