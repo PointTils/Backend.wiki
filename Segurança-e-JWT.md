@@ -93,7 +93,7 @@ flowchart TD
 ### Fluxo de Configuração de Segurança
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[SecurityConfiguration] --> B[Configura CORS]
     A --> C[Configura CSRF]
     A --> D[Adiciona JwtFilter]
@@ -105,10 +105,10 @@ flowchart LR
     
     E --> I[Endpoints públicos]
     E --> J[Endpoints protegidos]
-    I --> K[/api/jwt-test/publico]
-    I --> L[/api/points/**]
-    I --> M[/]
-    J --> N[Todos os outros endpoints]
+    I --> K["/api/jwt-test/publico"]
+    I --> L["/api/points/**"]
+    I --> M["/"]
+    J --> N["Todos os outros endpoints"]
 ```
 
 ## 🛡️ Configurações de Segurança
