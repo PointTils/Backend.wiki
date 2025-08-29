@@ -4,7 +4,7 @@ Welcome to the Backend wiki!## 📂 Tópicos
 - [Gerando artefatos Docker](https://github.com/PointTils/Backend/wiki/Gerando-artefatos-Docker)
 - [Pull Requests Backend](https://github.com/PointTils/Backend/wiki/Pull-Requests)
 - [Tutoriais Backend](https://github.com/PointTils/Backend/wiki/Tutoriais)
-- [Segurança e JWT Backend](https://github.com/PointTils/Backend/wiki/Tutoriais)
+- [Segurança e JWT Backend](https://github.com/PointTils/Backend/wiki/Seguran%C3%A7a-e-JWT)
 
 ## 🔗 Links úteis
 - [Swagger API Docs - Point Tils](https://pointtils-backend-url/docs)
